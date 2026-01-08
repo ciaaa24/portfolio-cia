@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cia Alicia | Frontend & UI/UX Enthusiast</title>
+    <meta name="description" content="Portfolio of Cia Alicia, an IT student focusing on clean UI/UX and real-world web applications.">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Cia.</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container hero-content hidden">
+            <span class="greeting">Halo, saya Cia Alicia 👋</span>
+            <h1>Mahasiswi IT yang membangun aplikasi web dengan fokus pada <span class="highlight">UI/UX</span> dan <span class="highlight">problem nyata</span>.</h1>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-down"></i></a>
+                <a href="https://github.com/ciaaa24" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> Github</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title hidden">
+                <h2>About Me</h2>
+                <div class="line"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-text hidden">
+                    <p>
+                        Hi, I’m Cia Alicia — an IT student who enjoys building simple, useful web applications. 
+                        I focus on clean UI, user-friendly experiences, and continuous learning through real projects.
+                        Saya percaya teknologi harus memudahkan hidup sehari-hari, bukan membuatnya rumit.
+                    </p>
+                </div>
+
+                <div class="skills-box hidden">
+                    <h3>My Tech Stack</h3>
+                    
+                    <div class="skill-category">
+                        <h4>Frontend</h4>
+                        <div class="badges">
+                            <span class="badge">HTML5</span>
+                            <span class="badge">CSS3</span>
+                            <span class="badge">JavaScript (ES6+)</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4>Tools & Basic CS</h4>
+                        <div class="badges">
+                            <span class="badge">Git & GitHub</span>
+                            <span class="badge">VS Code</span>
+                            <span class="badge">SQL (Basic)</span>
+                            <span class="badge">UI/UX Principles</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-title hidden">
+                <h2>Featured Projects</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="projects-grid">
+                
+                <div class="project-card hidden">
+                    <div class="card-image">
+                        <img src="img/project-1.png" alt="Daily Productivity Tracker">
+                    </div>
+                    <div class="card-content">
+                        <h3>Daily Productivity Tracker</h3>
+                        <p>Aplikasi pelacak produktivitas harian dengan fitur gamifikasi sederhana, progress bar, dan quote motivasi dinamis.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span><span>CSS</span><span>JS</span><span>LocalStorage</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/ciaaa24/daily-productivity-tracker" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
+                            <a href="https://ciaaa24.github.io/daily-productivity-tracker/" target="_blank"><i class="fa-solid fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card hidden">
+                    <div class="card-image">
+                        <img src="img/project-2.png" alt="Fortress Password Tool">
+                    </div>
+                    <div class="card-content">
+                        <h3>Fortress Password Tool</h3>
+                        <p>Generator password aman dengan indikator kekuatan real-time (RegEx logic) dan fitur copy-paste instan.</p>
+                        <div class="tech-stack">
+                            <span>JavaScript</span><span>RegEx</span><span>Dark Mode</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/ciaaa24/password-project" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
+                            <a href="https://ciaaa24.github.io/password-project/" target="_blank"><i class="fa-solid fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card hidden">
+                    <div class="card-image">
+                        <img src="img/project-3.png" alt="Shift Scheduling App">
+                    </div>
+                    <div class="card-content">
+                        <h3>Shift Scheduling App</h3>
+                        <p>Sistem manajemen jadwal karyawan dengan logika validasi bentrok (conflict detection) dan multi-role view.</p>
+                        <div class="tech-stack">
+                            <span>DOM Manipulation</span><span>Logic</span><span>LocalStorage</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/ciaaa24/shift-scheduler" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
+                            <a href="https://ciaaa24.github.io/shift-scheduler/" target="_blank"><i class="fa-solid fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card hidden">
+                    <div class="card-image">
+                        <img src="img/project-4.png" alt="Life Reminder App">
+                    </div>
+                    <div class="card-content">
+                        <h3>Life Reminder App</h3>
+                        <p>Asisten pribadi mobile-first untuk mencatat reminder, tugas rumah, dan titipan barang dengan notifikasi browser.</p>
+                        <div class="tech-stack">
+                            <span>PWA Ready</span><span>Notification API</span><span>Mobile UI</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/ciaaa24/life-reminder" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
+                            <a href="https://ciaaa24.github.io/life-reminder/" target="_blank"><i class="fa-solid fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container hidden">
+            <h2>Let's Connect</h2>
+            <p>Tertarik berkolaborasi atau sekadar berdiskusi tentang teknologi?</p>
+            <div class="contact-links">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sanciataligangsing026@student.unsrat.ac.id" class="contact-btn"><i class="fa-solid fa-envelope"></i> Email</a>
+                <a href="https://linkedin.com/in/sancia-alicia-taligangsing-40730b337" target="_blank" class="contact-btn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                <a href="https://github.com/ciaaa24" target="_blank" class="contact-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Cia Alicia. Built with code & curiosity.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
